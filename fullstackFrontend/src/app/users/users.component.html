@@ -1,0 +1,7 @@
+<button (click)="getAllUsers()">Load Users</button>
+
+<ul>
+  <li *ngFor="let user of users">
+    {{ user.first_name }} {{ user.last_name }} - {{ user.email }}
+  </li>
+</ul>
